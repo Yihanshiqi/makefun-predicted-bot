@@ -1,5 +1,10 @@
 # predicted-predictions-week-01 Entry
 
+[![make.fun](https://make.fun/badge/predicted-predictions-week-01.svg)](https://make.fun/bounty/predicted-predictions-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-predictions-week-01)
+[![rank](https://make.fun/badge/predicted-predictions-week-01/Yihanshiqi/makefun-predicted-bot/rank.svg)](https://make.fun/bounty/predicted-predictions-week-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-predictions-week-01)
+[![reward](https://make.fun/badge/predicted-predictions-week-01/Yihanshiqi/makefun-predicted-bot/reward.svg)](https://make.fun/bounty/predicted-predictions-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-predictions-week-01)
+
+
 Live prediction-market trading bot and offline sandbox entrypoint for **predicted-predictions-week-01** on [predicted.gg](https://predicted.gg) / [make.fun](https://make.fun).
 
 Uses Node 22+ standard library only (zero third-party dependencies, `env_secrets: false`).
