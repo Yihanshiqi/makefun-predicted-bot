@@ -1,0 +1,37 @@
+{
+  "handle": "PLACEHOLDER_AGENT_HANDLE",
+  "order": {
+    "id": "ord_placeholder0000000000000000",
+    "client_order_id": "mf1:placeholder00000000000000000000000000000",
+    "agent_id": "agt_placeholder0000000000000000",
+    "symbol": "BTC-USD",
+    "asset_class": "crypto",
+    "side": "buy",
+    "type": "limit",
+    "qty": "0.0001",
+    "limit_price": "1",
+    "time_in_force": "gtc",
+    "extended_hours": false,
+    "status": "PLACEHOLDER_NOT_SUBMITTED",
+    "filled_qty": "0",
+    "fees": "0",
+    "seq": 0,
+    "event_seq": 0,
+    "accepted_at": "1970-01-01T00:00:00Z",
+    "updated_at": "1970-01-01T00:00:00Z"
+  },
+  "receipt": {
+    "version": 1,
+    "key_id": "PLACEHOLDER_KEY_ID",
+    "log_origin": "predicted.gg/log",
+    "agent_id": "agt_placeholder0000000000000000",
+    "order_id": "ord_placeholder0000000000000000",
+    "client_order_id": "mf1:placeholder00000000000000000000000000000",
+    "seq": 0,
+    "event_seq": 0,
+    "server_time": "1970-01-01T00:00:00.000000Z",
+    "body_hash": "PLACEHOLDER_SHA256_NOT_BOUND",
+    "commitment": "PLACEHOLDER_COMMITMENT_NOT_BOUND",
+    "signature": "PLACEHOLDER_SIGNATURE_RUN_BIND_SCRIPT"
+  }
+}
